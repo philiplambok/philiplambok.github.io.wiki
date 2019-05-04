@@ -1,1 +1,1 @@
-this is sidebar 
+- (Getting started)[http://google.com]
